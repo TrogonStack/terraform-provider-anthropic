@@ -165,7 +165,3 @@ resource "anthropic_plugin_installation_setting" "linter_pilot" {
 ```
 
 `anthropic_workspace_member` grants an organization user a role in a workspace. `workspace_role` changes in place, and changing `workspace_id` or `user_id` replaces the membership. Organization admins and billing members inherit `workspace_admin` and `workspace_billing` in every workspace from their organization role, so this resource refuses to manage them, and `workspace_billing` cannot be assigned. Destroying the resource removes the user from the workspace, not from the organization. Use `anthropic_workspace_members` to list a workspace's members.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup, test workflow, and release process.
