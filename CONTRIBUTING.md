@@ -33,7 +33,7 @@ All resources live in the flat `internal/provider/` package, named `resource_<na
 
 ## Commits
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off:
+Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off, except release commits that the release GitHub App creates:
 
 ```bash
 git commit -s -m "fix(workspace): keep unmanaged members on update"
